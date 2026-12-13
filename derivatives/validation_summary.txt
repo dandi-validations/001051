@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 3194
+By severity:
+  ERROR: 175
+  WARNING: 2353
+  INFO: 666
+By validator:
+  nwbinspector: 2431
+  dandi: 666
+  pynwb: 97
+By standard:
+  N/A: 2431
+  DANDI-LAYOUT: 666
+  NWB: 97
